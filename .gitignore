@@ -1,0 +1,31 @@
+# Build artifacts & compiled binaries (published via GitHub Releases, not git source)
+solution/build/
+solution/outputs/
+*.exe
+*.obj
+*.pdb
+*.res
+*.lib
+*.dll
+*.sys
+*.cat
+*.etl
+*.pcap
+*.pcapng
+*.wav
+
+# Local machine state, backups, logs, private MACs/serials
+solution/work/
+solution/config/*.local.json
+captures/
+*.log
+*.jsonl
+
+# Proprietary firmware binaries (NEVER commit - extracted locally by Setup)
+*.bin
+
+# Python & IDE caches
+__pycache__/
+*.pyc
+.vscode/
+.vs/
